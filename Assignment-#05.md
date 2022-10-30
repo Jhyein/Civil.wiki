@@ -4,24 +4,27 @@ Chapter 5  Map Making에서  5.6.1부터 5.6.4까지 따라하기
 - OSM 자료뿐만아니라, AirBNB 부분도 다 따라하기
 
 ### 자료 다운로드
-
+![측량5 1](https://user-images.githubusercontent.com/65594921/198881368-b4b58a80-048e-4a9a-98ec-95c74c386e8e.JPG)
 > OSM
 
+![측량5 2](https://user-images.githubusercontent.com/65594921/198881384-2d7a52a2-5d93-4938-b142-aa8a232b7270.JPG)
 > London boroughs
 
+![측량5 3](https://user-images.githubusercontent.com/65594921/198881398-655f1b69-ffcc-4418-aa29-042e32d096f4.JPG)
 > World cities
 
+![측량5 4](https://user-images.githubusercontent.com/65594921/198881409-dd83f8a7-5c9e-49bc-8cc6-ff9b1ac68bbf.JPG)
 > Airbnb
 
+![측량5 5](https://user-images.githubusercontent.com/65594921/198881432-f20e5e5f-4e90-4867-86a2-e2cde02ec22a.JPG)
 > GADM
 
-## 5.6.1 Load data
+## 5.6.2 Manipulate data
 
+![측량5 6](https://user-images.githubusercontent.com/65594921/198881471-6818218d-410f-4da2-9c54-4eb673ab609d.jpg)
+> 파일 로드
 
-Load QGIS, Open and Save a new project (Project > New)
+![측량5 7](https://user-images.githubusercontent.com/65594921/198881488-b8010a38-4518-454c-8825-408ebe5c58c2.jpg)
+> OSM 데이터 재투영
 
-Right click on GeoPackage and create a new database to store our data in .gpkg
-
-Load our data layers: London boroughs and OSM data (OSM data should be the gis_osm_pois_a_free_1 polygon layer).
-
-Make sure the processing toolbox is active…go Plugins > Manage and Install Plugins > Installed (left side of the box that opens), Processing should be ticked….then select the cog that is in the toolbar — within the sqaure box in the image below.
+>
