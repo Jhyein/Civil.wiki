@@ -27,4 +27,6 @@ Chapter 5  Map Making에서  5.6.1부터 5.6.4까지 따라하기
 ![측량5 7](https://user-images.githubusercontent.com/65594921/198881488-b8010a38-4518-454c-8825-408ebe5c58c2.jpg)
 > OSM 데이터 재투영
 
->
+![측량5 8](https://user-images.githubusercontent.com/65594921/198882025-59742847-e6b3-425a-bef1-111750874484.jpg)
+![측량5 9](https://user-images.githubusercontent.com/65594921/198882038-26099210-136b-4882-845d-2505855b49aa.jpg)
+> 속성별 추출
