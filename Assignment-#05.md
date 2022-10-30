@@ -31,4 +31,6 @@ Chapter 5  Map Making에서  5.6.1부터 5.6.4까지 따라하기
 ![측량5 9](https://user-images.githubusercontent.com/65594921/198882038-26099210-136b-4882-845d-2505855b49aa.jpg)
 > 속성별 추출
 
+![측량5 10](https://user-images.githubusercontent.com/65594921/198882923-1063ee94-7539-43b8-9a5a-1c5ac3b19b77.jpg)
+![측량5 11](https://user-images.githubusercontent.com/65594921/198882943-a2efbced-8a1b-465b-87a7-e31e11f06167.jpg)
 > 위치별
