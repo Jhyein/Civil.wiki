@@ -5,6 +5,9 @@ Chapter 5  Map Making에서  5.6.1부터 5.6.4까지 따라하기
 ***
 
 ### 자료 다운로드
+<details>
+    <summary>자세히</summary>
+
 > OSM
 
 ![측량5 1](https://user-images.githubusercontent.com/65594921/198881368-b4b58a80-048e-4a9a-98ec-95c74c386e8e.JPG)
@@ -25,7 +28,11 @@ Chapter 5  Map Making에서  5.6.1부터 5.6.4까지 따라하기
 
 ![측량5 5](https://user-images.githubusercontent.com/65594921/198881432-f20e5e5f-4e90-4867-86a2-e2cde02ec22a.JPG)
 
+</details>
+
 ## 5.6.2 Manipulate data
+<details>
+    <summary>자세히</summary>
 
 > 파일 로드
 
@@ -55,3 +62,4 @@ Chapter 5  Map Making에서  5.6.1부터 5.6.4까지 따라하기
 위치로 추출
 ![bandicam 2022-10-31 14-14-46-794](https://user-images.githubusercontent.com/65594921/198936665-2c21285a-9c93-4fbe-9f7a-70067c7bdc91.jpg)
 
+</details>
