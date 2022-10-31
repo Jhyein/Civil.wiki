@@ -61,5 +61,26 @@ Chapter 5  Map Making에서  5.6.1부터 5.6.4까지 따라하기
 ![bandicam 2022-10-31 14-14-19-657](https://user-images.githubusercontent.com/65594921/198936618-116bf7c8-b483-4fb3-a7f7-e508cb247628.jpg)
 위치로 추출
 ![bandicam 2022-10-31 14-14-46-794](https://user-images.githubusercontent.com/65594921/198936665-2c21285a-9c93-4fbe-9f7a-70067c7bdc91.jpg)
+결합
+![bandicam 2022-10-31 14-29-58-102](https://user-images.githubusercontent.com/65594921/198938775-efd5d4e0-5c34-478c-a7ea-c33efaa4bd94.jpg)
 
 </details>
+
+## 5.6.3 Map data
+<details>
+    <summary>자세히</summary>
+
+> 두 레이어 분류
+
+![bandicam 2022-10-31 14-28-49-545](https://user-images.githubusercontent.com/65594921/198938805-fa6c70d3-782f-42a3-a428-cd2e2457d5be.jpg)
+![bandicam 2022-10-31 14-34-10-796](https://user-images.githubusercontent.com/65594921/198938852-52594377-a277-416d-8a53-ec95e21948ed.jpg)
+
+> 인쇄&범례&라벨 설정
+
+![bandicam 2022-10-31 14-49-45-235](https://user-images.githubusercontent.com/65594921/198942302-a888d1fc-2a4e-4635-8970-0afc1710878c.jpg)
+![bandicam 2022-10-31 15-17-27-075](https://user-images.githubusercontent.com/65594921/198943765-78ef5d66-9d7f-4924-bccd-c5a6eb5f7e45.jpg)
+
+</details>
+
+## 최종
+![Assignment #05](https://user-images.githubusercontent.com/65594921/198943788-ab2d2f8a-20fc-4328-8e6b-3a5eaabf8317.png)
